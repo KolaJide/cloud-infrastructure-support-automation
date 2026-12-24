@@ -1,0 +1,26 @@
+
+groups:
+  - name: container-alerts
+    rules:
+      - alert: ContainerHighCPU
+        expr: |
+          sum by (name) (
+            rate(container_cpu_usage_seconds_total{name!=""}[5m])
+          ) > 0.8
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High CPU usage in container"
+          description: "Container {{ $labels.name }} has used more than 80% of one CPU core for over 5 minutes."
+
+
+      - alert: ContainerHighMemory
+        expr: |
+          container_memory_working_set_bytes{name!=""} > 1073741824
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High memory usage in container"
+          description: "Container {{ $labels.name }} is using more than 1 GiB of memory for over 5 minutes."

@@ -1,0 +1,16 @@
+﻿global:
+  resolve_timeout: 5m
+
+route:
+  receiver: "python-adapter"
+  group_by:
+    - alertname
+  group_wait: 10s
+  group_interval: 5m
+  repeat_interval: 4h
+
+receivers:
+  - name: "python-adapter"
+    webhook_configs:
+      - url: "http://adapter:8000/webhook"
+        send_resolved: true
