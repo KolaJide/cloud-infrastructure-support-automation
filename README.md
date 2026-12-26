@@ -4,6 +4,13 @@ A local Docker-based infrastructure monitoring and support automation lab built 
 
 This project demonstrates how infrastructure monitoring tools can work together to identify operational issues and automatically create support tickets for administrator investigation.
 
+## Project Article
+
+I documented the development of this project in a Medium article, covering the architecture, implementation, testing, troubleshooting, and lessons learned.
+
+Read the full article:
+https://medium.com/@moritzknight/building-a-cloud-support-automation-lab-with-docker-prometheus-grafana-and-zammad-836a33eb63af
+
 ## Project Overview
 
 The lab uses Prometheus and cAdvisor to monitor Docker containers, Grafana to visualize metrics, Alertmanager to route alerts, and a Python FastAPI adapter to integrate monitoring events with Zammad.
