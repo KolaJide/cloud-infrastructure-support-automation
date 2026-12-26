@@ -62,7 +62,12 @@ services:
     container_name: support-lab-adapter
     ports:
       - "127.0.0.1:8000:8000"
+    environment:
+      ZAMMAD_URL: ${ZAMMAD_URL}
+      ZAMMAD_API_TOKEN: ${ZAMMAD_API_TOKEN}
+      ZAMMAD_CUSTOMER_EMAIL: ${ZAMMAD_CUSTOMER_EMAIL}
     restart: unless-stopped
+
 
 volumes:
   prometheus-data:

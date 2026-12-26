@@ -24,3 +24,14 @@ groups:
         annotations:
           summary: "High memory usage in container"
           description: "Container {{ $labels.name }} is using more than 1 GiB of memory for over 5 minutes."
+
+
+      - alert: CadvisorDown
+        expr: up{job="cadvisor"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "cAdvisor exporter is unavailable"
+          description: "Prometheus cannot scrape cAdvisor. Container monitoring data may be unavailable."
+
