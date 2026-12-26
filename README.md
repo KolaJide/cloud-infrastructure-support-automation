@@ -210,8 +210,8 @@ up{job="cadvisor"} == 0
 - [x] Exporter outage simulation
 - [x] Automated ticket creation verified
 - [x] Recovery verification
-- [ ] Final documentation and screenshots
-- [ ] Technical article publication
+- [x] Final documentation and screenshots
+- [x] Technical article publication
 
 ## Author
 
