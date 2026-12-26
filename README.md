@@ -1,4 +1,4 @@
-# Cloud Infrastructure Support Automation
+﻿# Cloud Infrastructure Support Automation
 
 A local Docker-based infrastructure monitoring and support automation lab built to demonstrate container monitoring, alert detection, automated incident ticket creation, and recovery verification.
 
@@ -52,6 +52,20 @@ flowchart TD
 - Python FastAPI adapter for processing monitoring alerts.
 - Automated Zammad ticket creation.
 - Controlled incident simulations and recovery verification.
+
+## Project Screenshots
+
+### Grafana Monitoring Dashboard
+
+![Grafana dashboard showing container CPU and memory usage](screenshots/grafana-monitoring-dashboard.png)
+
+### Prometheus Alert Rules
+
+![Prometheus alert rules for CPU, memory and cAdvisor availability](screenshots/prometheus-alert-rules.png)
+
+### Zammad Incident Tickets
+
+![Zammad tickets generated from monitoring alerts](screenshots/zammad-incident-tickets.png)
 
 ## Incident Simulation Results
 
@@ -197,3 +211,7 @@ up{job="cadvisor"} == 0
 Developed as a hands-on Cloud Infrastructure Administration and Support Automation portfolio project.
 
 **Repository:** https://github.com/KolaJide/cloud-infrastructure-support-automation
+
+
+
+
